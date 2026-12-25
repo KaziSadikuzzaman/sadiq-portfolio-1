@@ -1,0 +1,389 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  background-color: #fffefa;
+}
+
+/* common class */
+
+.btn {
+  background-color: #872bff;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  box-shadow: 0 11px 30px 0 #8c8c8c;
+  cursor: pointer;
+  margin-right: 20px;
+  transition: all 1s;
+}
+
+.btn:hover {
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #872bff;
+  color: #1c1c1c;
+}
+
+.btn-white {
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #872bff;
+  color: #1c1c1c;
+}
+
+.container {
+  width: 88%;
+  margin: 0 auto;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.cardbox {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 40px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 4px 4px 25% #000000;
+  border-radius: 15px;
+}
+
+.card * {
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 24px;
+  font-weight: bolder;
+  color: #0d1321;
+}
+
+.card p {
+  font-size: 16px;
+  font-weight: normal;
+  color: #0d1321;
+  line-height: 25px;
+}
+
+.card a {
+  font-size: 16px;
+  font-weight: bold;
+  color: #0d1321;
+}
+
+.project-card {
+  padding: 48px;
+  background-color: #ffffff;
+  border: 1px solid #872bff;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.project-img img {
+  width: 400px;
+  border-radius: 20px;
+}
+
+.project-content h3 {
+  font-size: 30px;
+  color: #0e0e0e;
+  font-weight: bold;
+}
+
+.project-content p {
+  font-size: 16px;
+  color: #0e0e0e70;
+  font-weight: normal;
+  line-height: 24px;
+}
+
+.project-content * {
+  margin-bottom: 20px;
+}
+
+.logo {
+  padding: 40px;
+  background-color: #ffffff;
+  border: 1px solid #0e0e0e15;
+  border-radius: 16px;
+}
+
+.logo:hover {
+  background-color: #f3f0f0d5;
+  transform: all 0.5s;
+}
+
+.hidden {
+  display: none;
+}
+
+/* common class */
+
+#hero {
+  padding-top: 50px;
+  background: url(images/Hero-bg.png);
+  background-size: 500px;
+  margin-bottom: 150px;
+}
+
+#hero-container {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 0 auto;
+  width: 88%;
+
+  padding-right: 20px;
+}
+
+.contant {
+  padding-bottom: 100px;
+}
+
+.contant h1 {
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+.contant h1 span {
+  color: #872bff;
+}
+
+.contant p {
+  font-size: 18px;
+  color: #8a8a8a;
+  font-weight: 500;
+  line-height: 25px;
+  margin-bottom: 30px;
+}
+
+.image img {
+  width: 500px;
+  vertical-align: middle;
+}
+
+#skill,
+#project,
+#experience {
+  margin-bottom: 150px;
+}
+
+.heading h4 {
+  font-size: 24px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  color: #872bff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.heading h2 {
+  font-size: 44px;
+  font-weight: bold;
+}
+
+.experience-card {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.btn-container {
+  text-align: center;
+  padding: 60px 0;
+}
+
+#footer {
+  margin-bottom: 50px;
+  display: flex;
+}
+
+.footer-cotant {
+  width: 600px;
+  margin-left: 20px;
+}
+
+.footer-cotant p {
+  font-size: 16px;
+  color: #5b5757;
+  font-weight: normal;
+}
+
+.footer-img {
+  width: 200px;
+  display: flex;
+  gap: 30px;
+  margin-left: 450px;
+}
+
+/* responsive */
+
+/* laptop device 1025-1200 */
+@media screen and (max-width: 1200px) {
+  .contant h1 {
+    font-size: 40px;
+  }
+  .hero-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .contant p {
+    font-size: 14px;
+  }
+
+  .footer-cotant {
+    width: 60%;
+  }
+
+  .footer-cotant p {
+    font-size: 14px;
+  }
+
+  .footer-img {
+    width: 30%;
+    margin-left: 300px;
+  }
+}
+
+/* tablet device 769-1024*/
+@media screen and (max-width: 1024px) {
+  #hero-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .contant {
+    padding: 0;
+  }
+
+  .hero-btn {
+    flex-direction: row;
+    justify-content: center;
+  }
+  .image img {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .cardbox {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .project-img img {
+    width: 300px;
+  }
+
+  .project-content * {
+    margin-bottom: 10px;
+  }
+
+  .footer-img {
+    margin-left: 150px;
+  }
+}
+
+/* android device landscape 569-768 */
+@media screen and (max-width: 768px) {
+  .heading h2 {
+    font-size: 30px;
+  }
+
+  .project-card {
+    flex-direction: column;
+  }
+
+  .project-img img {
+    width: 100%;
+  }
+
+  .experience-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #footer {
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+  .footer-img {
+    margin-left: 0;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-cotant {
+    width: 100%;
+    margin: 0;
+    justify-content: center;
+  }
+}
+
+/* android device portrait 320 */
+@media screen and (max-width: 320px) {
+  #hero-container {
+    width: 98%;
+    margin-left: 20px;
+  }
+
+  .contant h1 {
+    font-size: 30px;
+  }
+
+  .image img {
+    width: 100%;
+  }
+
+  .hero-btn {
+    flex-direction: column;
+  }
+
+  .project-card {
+    padding: 15px;
+  }
+
+  .project-content {
+    text-align: center;
+  }
+
+  #hero-container {
+    padding: 0;
+  }
+
+  .btn {
+    margin-right: 0;
+  }
+
+  .footer-cotant p {
+    font-size: 12px;
+  }
+}
